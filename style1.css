@@ -100,3 +100,101 @@ button:hover{
   background-color:purple;
   transition: 3s;
 }
+
+.container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+.car-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:20px;
+}
+
+.car-card{
+    width:300px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    padding:15px;
+    text-align:center;
+}
+
+/* Desktop  */
+body{
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+/* Mobile */
+@media screen and (max-width: 599px){
+
+    body{
+        background-color: lightblue;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container{
+        width: 95%;
+    }
+}
+
+/* Tablet */
+@media screen and (min-width: 600px) and (max-width: 1024px){
+
+    body{
+        background-color: lightgreen;
+    }
+
+    h1{
+        font-size: 45px;
+    }
+
+    .container{
+        width: 90%;
+    }
+}
+
+/* Desktop */
+@media screen and (min-width: 1025px){
+
+    body{
+        background-color: white;
+    }
+
+    h1{
+        font-size: 60px;
+    }
+
+    .container{
+        width: 80%;
+    }
+}
