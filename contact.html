@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <a href="index.html">home page</a>
+    <meta charset="UTF-8">
+    <title>Contact Form</title>
+    <style>
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+
+        input, select, textarea {
+            display: block;
+            width: 300px;
+            margin-bottom: 5px;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<form id="contactForm">
+
+    <label>First Name:</label>
+    <input type="text" id="firstName">
+    <span id="firstNameError" class="error"></span>
+
+    <label>Last Name:</label>
+    <input type="text" id="lastName">
+    <span id="lastNameError" class="error"></span>
+
+    <label>Email Address:</label>
+    <input type="email" id="email">
+    <span id="emailError" class="error"></span>
+
+    <label>Reason for Inquiry:</label>
+    <select id="reason">
+        <option value="">-- Select Reason --</option>
+        <option value="General">General</option>
+        <option value="Feedback">Feedback</option>
+        <option value="Technical Support">Technical Support</option>
+    </select>
+    <span id="reasonError" class="error"></span>
+
+    <label>Message:</label>
+    <textarea id="message" rows="5"></textarea>
+    <span id="messageError" class="error"></span>
+
+    <br>
+    <button type="submit">Submit</button>
+
+</form>
+
+<script src="contact.js"></script>
+
+</body>
+</html>
